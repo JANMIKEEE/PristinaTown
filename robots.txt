@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://janmikeee.github.io/PristinaTown/sitemap.xml
